@@ -1,8 +1,9 @@
 public class AppTest {
     public static void main(String[] args) {
-        int a = 10;
+        int a = 100;
         int b = 20;
         int sum = a + b;
+        int dif = a-b;
 
         System.out.println("Value of a: " + a);
         System.out.println("Value of b: " + b);
